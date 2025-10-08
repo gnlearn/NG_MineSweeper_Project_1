@@ -13,7 +13,7 @@ One of the challenges, I faced was working with the DOM loading. This was mostly
 Used Github Copilot Ask mode:
  - For the background animation on the landing page. landing_page 28-57, 74-80
  - It helped find bootstrap classes to fit and space the elements in the dark green top bar of the game. These were very useful because I was able to remember and apply them to my other elements. The prompt was asked for options for spacing/distribution as a quicker method of reading the documentation. game.html 42
- - Basic javascript functions that I didn't know: how to make a 2D array, how to generate a random number. scripts.js 42, 54-55
+ - Basic javascript functions that I didn't know: how to make a 2D array, how to generate a random number. scripts.js 42, 54-55\
 ChatGPT
  - Landing page was not scaling correctly on mobile, so asked how to fix that. landing_page.html 59-68
 
