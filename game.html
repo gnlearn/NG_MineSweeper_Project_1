@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minesweeper</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        .btn-light{
+            color:black;
+            background-color: #eaf3e6;
+            border: transparent;
+        }
+
+        .btn-light:hover{background-color: #d6e6b5;}
+         
+        body{background: #eaf3e6;}
+
+        .btn-primary{
+            background-color: #6a8a2e;
+            border: transparent;
+        }
+
+        .btn-primary:hover{background-color: #4a752c;}
+
+        .close{
+            border: transparent;
+            background-color: transparent;
+        }
+
+        h4{color: white;}
+    </style>
+</head>
+<body>
+
+    <div class="d-flex flex-column align-items-center justify-content-center min-vh-100">
+    <h1 class="text-md-center m-3">Minesweeper Mini</h1>
+
+    <!--Dark green top bar with counter elements - Copilot helped with the class options-->
+    <div class="d-flex justify-content-between align-items-center gap-3 mx-auto p-2 hud" style="background-color: #4a752c;">
+        <div class="d-flex">
+            <h4>🚩<h4 id = "flags"></h4></h4>
+        </div>
+        <div class="d-flex">
+            <h4>⌛<h4 id = "output"></h4></h4>
+            <h4>s</h4>
+        </div>
+        <button onclick="reset()" type="button" class="btn btn-light">Reset</button>
+    </div>
+
+    <!--Board-->
+    <div id="board" class="justify-content-center"></div>
+    </div>
+    
+    <!--Lose Modal from Bootstrap Documentation-->
+    <div class="modal fade" id="exampleModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="exampleModalLabel">BOOOM! Game over...</h5>
+            <button onclick="closeModal(exampleModal)" type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body">
+            Wah, waaah, waaaaaah. Play again?
+        </div>
+        <div class="modal-footer">
+            
+            <button onclick="reset()" type="button" class="btn btn-primary">Reset</button>
+        </div>
+        </div>
+    </div>
+    </div>
+
+    <!--Win Modal from Bootstrap Documentation-->
+    <div class="modal fade" id="winModal" tabindex="-1" role="dialog" aria-labelledby="winModalLabel" aria-hidden="true">
+    <div class="modal-dialog" role="document">
+        <div class="modal-content">
+        <div class="modal-header">
+            <h5 class="modal-title" id="winModalLabel">YOU WIN!!!</h5>
+            
+            <button onclick="closeModal(winModal)" type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+            </button>
+        </div>
+        <div class="modal-body d-flex">
+            <p>⌛</p>
+            <p id = "modal-output"></p>&nbsp;
+            <p> seconds!</p>&nbsp;
+            Can you solve it faster?
+            
+        </div>
+        <div class="modal-footer">
+            
+            <button onclick="reset()" type="button" class="btn btn-primary">Reset</button>
+        </div>
+        </div>
+    </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="scripts.js"></script>
+</body>
+</html>
